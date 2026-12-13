@@ -1,0 +1,6 @@
+services:
+test:
+  build: .
+  container_name: house-price-api
+  ports:
+    - '8000:8000'
